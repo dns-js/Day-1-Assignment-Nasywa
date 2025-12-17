@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flexbox Cards</title>
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f4f4f4;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 20px;
+      max-width: 1000px;
+      width: 100%;
+      padding: 20px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      margin-bottom: 15px;
+      color: #555;
+    }
+
+    .card button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <section class="card-section">
+    <div class="card">
+      <h3>Card Pertama</h3>
+      <p>Short description card pertama</p>
+      <button>Read More</button>
+    </div>
+
+    <div class="card">
+      <h3>Card Kedua</h3>
+      <p>Short description card kedua</p>
+      <button>Read More</button>
+    </div>
+
+    <div class="card">
+      <h3>Card Ketiga</h3>
+      <p>Short description card ketiga</p>
+      <button>Read More</button>
+    </div>
+  </section>
+</body>
+</html>
